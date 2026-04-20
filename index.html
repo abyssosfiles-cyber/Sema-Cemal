@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bizim Hikayemiz</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#ffe4e1,#ffffff);
+color:#333;
+text-align:center;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+font-size:40px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:20px;
+background:#ff6b9a;
+color:white;
+cursor:pointer;
+margin-top:15px;
+}
+
+/* SECTIONS */
+.section{
+padding:80px 20px;
+max-width:800px;
+margin:auto;
+}
+
+/* GALERİ */
+.gallery img{
+width:200px;
+border-radius:15px;
+margin:10px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* GİZLİ MESAJ */
+.secret{
+display:none;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<h1>Bizim Hikayemiz ❤️</h1>
+<p>Bazı şeyler yaşanmaz… hissedilir.</p>
+<button onclick="start()">Hikayemize Başla</button>
+</div>
+
+<div class="section" id="story">
+<h2>📅 Zaman Çizgimiz</h2>
+<p>📍 Tanışma → ☕ İlk buluşma → 📸 Anılar → ❤️ Biz</p>
+</div>
+
+<div class="section">
+<h2>📸 Fotoğraflarımız</h2>
+<div class="gallery">
+<img src="https://via.placeholder.com/200">
+<img src="https://via.placeholder.com/200">
+<img src="https://via.placeholder.com/200">
+</div>
+</div>
+
+<div class="section">
+<h2>🌙 Hayallerimiz</h2>
+<p>✈️ Birlikte gezmek</p>
+<p>☕ Sessiz kahve sabahları</p>
+<p>🌙 Birlikte yaşlanmak</p>
+</div>
+
+<div class="section">
+<button onclick="showSecret()">Sadece Sen</button>
+<div class="secret" id="secret">
+<p>Sen benim hayatımda tesadüf değil, anlam oldun ❤️</p>
+</div>
+</div>
+
+<audio id="music">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function start(){
+document.getElementById("music").play();
+document.getElementById("story").scrollIntoView({behavior:"smooth"});
+}
+
+function showSecret(){
+document.getElementById("secret").style.display="block";
+}
+</script>
+
+</body>
+</html>
